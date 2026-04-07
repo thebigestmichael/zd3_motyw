@@ -1,0 +1,47 @@
+body {
+    background-color: red;
+    font-size: 16px; /* 2.5rem Или 36px, 40px */
+    /* Семейство шрифтов: современные беззасечные */
+    font-family: Arial, Helvetica;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-top: 30;
+    margin-bottom: 10px;
+}
+h1 {
+  text-align: left;
+  /* Размер шрифта: 32-40px оптимально для десктопа */
+  font-size: 36px; /* 2.5rem Или 36px, 40px */
+  
+  /* Семейство шрифтов: современные беззасечные */
+  font-family: 'Montserrat', sans-serif;
+  
+  /* Жирность: bold или 700/800 */
+  font-weight: bold;
+  
+  /* Цвет: темный, но не чисто черный */
+  color: white;
+  
+  /* Межстрочный интервал для заголовков */
+  line-height: 1.2;
+  
+  /* Отступы: убираем сверху, добавляем снизу */
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+h2 {
+   text-align: left;
+   color: white;
+}
+/* img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+} */
+p {
+  text-align: left;
+  color: yellow;
+}
+div {
+    text-align: left
+}
